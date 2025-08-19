@@ -51,7 +51,7 @@ void telem::run()
                        g);
 
     serial.write(tx_msg, len);
-    //PRINTF("%s", tx_msg);
+    PRINTF("%s", tx_msg);
   }
 }
 

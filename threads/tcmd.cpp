@@ -1,6 +1,6 @@
 #include "tcmd.h"
 
-HAL_UART serial(UART_IDX3, GPIO_026, GPIO_027);
+HAL_UART serial(UART_IDX6, GPIO_038, GPIO_039);
 
 bool thread_tcmd::parse(const char *msg, tcmd_t *tcmd)
 {
